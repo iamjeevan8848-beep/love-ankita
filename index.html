@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    >
+
+    <meta name="theme-color" content="#f5f5f7">
+
+    <title>A Question for You</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Soft background effects -->
+    <div class="ambient-background" aria-hidden="true">
+        <div class="ambient-orb orb-one"></div>
+        <div class="ambient-orb orb-two"></div>
+        <div class="ambient-orb orb-three"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+
+    <!-- =====================================================
+         FIRST SCREEN
+    ====================================================== -->
+
+    <main id="questionPage" class="page page-visible">
+
+        <section class="hero-shell">
+
+            <nav class="top-bar">
+                <div class="brand">
+                    <span class="brand-dot"></span>
+                    <span>For You</span>
+                </div>
+
+                <div class="top-bar-text">
+                    A little surprise
+                </div>
+            </nav>
+
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    One important question
+                </p>
+
+                <h1>
+                    Do you love me, Ankita?
+                </h1>
+
+                <p class="hero-description">
+                    Before you answer, here are a few moments
+                    that mean a lot to me.
+                </p>
+
+            </div>
+
+
+            <!-- First six photos -->
+            <div class="memory-grid first-memory-grid">
+
+                <figure class="memory-card memory-large">
+                    <img
+                        class="memory-image"
+                        data-name="image1"
+                        alt="Our memory 1"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="memory-card">
+                    <img
+                        class="memory-image"
+                        data-name="image2"
+                        alt="Our memory 2"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="memory-card">
+                    <img
+                        class="memory-image"
+                        data-name="image3"
+                        alt="Our memory 3"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="memory-card">
+                    <img
+                        class="memory-image"
+                        data-name="image4"
+                        alt="Our memory 4"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="memory-card">
+                    <img
+                        class="memory-image"
+                        data-name="image5"
+                        alt="Our memory 5"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="memory-card memory-wide">
+                    <img
+                        class="memory-image"
+                        data-name="image6"
+                        alt="Our memory 6"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+            </div>
+
+
+            <section class="question-panel">
+
+                <div class="question-panel-copy">
+                    <p class="question-label">
+                        Choose carefully
+                    </p>
+
+                    <h2>
+                        So... what is your answer?
+                    </h2>
+                </div>
+
+
+                <div id="buttonPlayground" class="button-playground">
+
+                    <button
+                        id="yesButton"
+                        class="answer-button yes-button"
+                        type="button"
+                    >
+                        <span>Yes</span>
+                        <span class="button-icon">♥</span>
+                    </button>
+
+                    <button
+                        id="noButton"
+                        class="answer-button no-button"
+                        type="button"
+                    >
+                        No
+                    </button>
+
+                </div>
+
+                <p
+                    id="funnyMessage"
+                    class="funny-message"
+                    aria-live="polite"
+                ></p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         SECOND SCREEN
+    ====================================================== -->
+
+    <main id="lovePage" class="page page-hidden">
+
+        <section class="love-shell">
+
+            <nav class="top-bar">
+                <div class="brand">
+                    <span class="brand-dot active-dot"></span>
+                    <span>For You</span>
+                </div>
+
+                <button
+                    id="musicButton"
+                    class="music-button"
+                    type="button"
+                    aria-label="Pause music"
+                >
+                    <span class="music-bars" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+
+                    <span id="musicButtonText">
+                        Music playing
+                    </span>
+                </button>
+            </nav>
+
+
+            <header class="love-header">
+
+                <div class="heart-emblem" aria-hidden="true">
+                    <span>♥</span>
+                </div>
+
+                <p class="eyebrow">
+                    Best answer ever
+                </p>
+
+                <h1>
+                    I love you too.
+                </h1>
+
+                <p class="love-introduction">
+                    I knew there was only one correct answer.
+                    Thank you for being part of some of my
+                    favourite memories.
+                </p>
+
+            </header>
+
+
+            <!-- Second six photos -->
+            <div class="second-gallery">
+
+                <figure class="gallery-card gallery-tall">
+                    <img
+                        class="memory-image"
+                        data-name="image7"
+                        alt="Our memory 7"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img
+                        class="memory-image"
+                        data-name="image8"
+                        alt="Our memory 8"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img
+                        class="memory-image"
+                        data-name="image9"
+                        alt="Our memory 9"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="gallery-card gallery-wide">
+                    <img
+                        class="memory-image"
+                        data-name="image10"
+                        alt="Our memory 10"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img
+                        class="memory-image"
+                        data-name="image11"
+                        alt="Our memory 11"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img
+                        class="memory-image"
+                        data-name="image12"
+                        alt="Our memory 12"
+                    >
+                    <div class="image-shine"></div>
+                </figure>
+
+            </div>
+
+
+            <section class="final-card">
+
+                <p class="final-small-text">
+                    And this is only the beginning.
+                </p>
+
+                <h2>
+                    More moments. More memories. More us.
+                </h2>
+
+                <p>
+                    You are very special to me.
+                </p>
+
+                <div class="final-actions">
+
+                    <button
+                        id="restartButton"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        Watch again
+                    </button>
+
+                    <button
+                        id="heartButton"
+                        class="mini-heart-button"
+                        type="button"
+                        aria-label="Send hearts"
+                    >
+                        ♥
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                Made with love
+                <span>♥</span>
+            </footer>
+
+        </section>
+
+    </main>
+
+
+    <!-- Celebration particles are created here -->
+    <div
+        id="celebrationLayer"
+        class="celebration-layer"
+        aria-hidden="true"
+    ></div>
+
+
+    <!--
+        The music source is chosen automatically in script.js.
+
+        Supported names include:
+        music/music1.mp3
+        music/music1.m4a
+        music/music1.wav
+        music/music1.ogg
+    -->
+    <audio id="backgroundMusic" preload="auto" loop></audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
